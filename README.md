@@ -3,13 +3,12 @@
 A full-stack multi-tenant SaaS Notes platform built with React, Node.js, Express, and MongoDB.  
 This project enables organizations and users to securely create, manage, and upgrade their notes, with features like **role-based access, note limits, and tenant isolation**.  
 
-🚀 Inspired by Notion/Evernote, designed to practice **SaaS architecture, authentication, and scalable deployments**.
+
 
 ---
 
 ## 🌐 Live Demo
 🔗 [SaaS Notes App](https://saas-notes-gamma.vercel.app)  
-💻 [GitHub Repository](https://github.com/TEJASTATODE/saas-notes)
 
 ## 🔹 Features
 ✅ **User Authentication** – Secure login with JWT + bcrypt  
@@ -41,9 +40,4 @@ This project enables organizations and users to securely create, manage, and upg
 - 🌍 Vercel (Frontend)  
 - ☁️ Cloud-hosted backend (vercel/Render/others)  
 
-## ⚙️ Installation & Setup
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/TEJASTATODE/saas-notes.git
-cd saas-notes
